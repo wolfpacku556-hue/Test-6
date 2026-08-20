@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#0a0b12"/>
+      <stop offset="55%" stop-color="#12131c"/>
+      <stop offset="82%" stop-color="#1c1712"/>
+      <stop offset="100%" stop-color="#20160f"/>
+    </linearGradient>
+    <radialGradient id="forgeGlow" cx="50%" cy="78%" r="55%">
+      <stop offset="0%"  stop-color="#e0c070" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#c04818" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#c04818" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farTower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b3550"/>
+      <stop offset="100%" stop-color="#171a24"/>
+    </linearGradient>
+    <linearGradient id="nearTower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c1b22"/>
+      <stop offset="100%" stop-color="#0a0a0d"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22222a"/>
+      <stop offset="100%" stop-color="#0a0a0c"/>
+    </linearGradient>
+    <linearGradient id="waterGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0c070" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#e0c070" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soften" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- sky -->
+  <rect x="0" y="0" width="1600" height="900" fill="url(#sky)"/>
+  <!-- forge horizon glow -->
+  <ellipse cx="800" cy="700" rx="900" ry="360" fill="url(#forgeGlow)"/>
+
+  <!-- ================= FAR SKYLINE (hazy, distant spires) ================= -->
+  <g fill="url(#farTower)" opacity="0.55">
+    <polygon points="0,900 0,620 40,600 40,520 90,520 90,560 140,560 140,470 180,470 180,540 240,540 240,500 300,500 300,430 350,430 350,480 410,480 410,560 470,560 470,410 520,410 520,470 590,470 590,530 660,530 660,440 720,440 720,500 800,500 800,380 860,380 860,470 930,470 930,530 990,530 990,450 1050,450 1050,510 1120,510 1120,430 1180,430 1180,500 1250,500 1250,460 1310,460 1310,540 1380,540 1380,470 1440,470 1440,520 1500,520 1500,600 1560,600 1560,900" />
+  </g>
+
+  <!-- ================= NEAR SKYLINE / CATHEDRAL-FORGE ================= -->
+  <g fill="url(#nearTower)">
+    <!-- left cluster -->
+    <polygon points="0,900 0,560 30,560 30,470 55,430 80,470 80,560 120,560 120,500 150,500 150,610 210,610 210,530 230,500 250,530 250,610 300,610 300,650 0,650" />
+    <!-- central great cathedral-forge tower -->
+    <polygon points="620,900 620,470 655,470 655,400 690,330 700,300 710,330 720,400 720,470 760,470 760,560 800,560 800,470 840,470 840,400 850,330 860,300 870,330 880,400 880,470 920,470 920,560 960,560 960,650 620,650" />
+    <!-- side buttresses -->
+    <polygon points="560,900 560,620 590,620 590,560 620,560 620,900" />
+    <polygon points="960,900 960,560 990,560 990,620 1020,620 1020,900" />
+    <!-- right cluster -->
+    <polygon points="1300,900 1300,610 1350,610 1350,530 1370,500 1390,530 1390,610 1430,610 1430,560 1460,560 1460,470 1480,430 1500,470 1500,560 1530,560 1530,650 1300,650" />
+    <!-- industrial chimneys -->
+    <rect x="380" y="480" width="26" height="170" />
+    <rect x="1120" y="500" width="24" height="150" />
+  </g>
+
+  <!-- rose window on central tower -->
+  <g transform="translate(785,410)" stroke="#c8a040" stroke-width="2" fill="none" opacity="0.5">
+    <circle r="34"/>
+    <circle r="22"/>
+    <line x1="-34" y1="0" x2="34" y2="0"/>
+    <line x1="0" y1="-34" x2="0" y2="34"/>
+    <line x1="-24" y1="-24" x2="24" y2="24"/>
+    <line x1="-24" y1="24" x2="24" y2="-24"/>
+  </g>
+
+  <!-- hanging banners between towers -->
+  <g fill="#7a2410" opacity="0.4">
+    <polygon points="640,470 660,470 660,530 650,545 640,530" />
+    <polygon points="900,470 920,470 920,530 910,545 900,530" />
+  </g>
+
+  <!-- soft smoke wisps from chimneys -->
+  <g stroke="#9a9488" stroke-width="10" fill="none" opacity="0.10" filter="url(#soften)">
+    <path d="M393,480 C 380,440 420,410 400,370 C 385,335 415,310 400,280"/>
+    <path d="M1132,500 C 1120,460 1155,430 1140,395 C 1128,362 1152,340 1140,312"/>
+  </g>
+
+  <!-- ================= FOREGROUND DREADNOUGHT SILHOUETTE ================= -->
+  <g fill="url(#hull)">
+    <path d="M -20,760 L 120,742 L 300,730 L 520,724 L 780,720 L 1040,724 L 1280,732 L 1480,744 L 1620,760
+             L 1620,900 L -20,900 Z"/>
+    <!-- bow rise -->
+    <path d="M -20,760 L 40,700 L 130,720 L 120,742 Z"/>
+    <!-- forward turret -->
+    <path d="M 250,724 L 250,690 L 330,690 L 330,724 Z"/>
+    <ellipse cx="290" cy="688" rx="34" ry="10"/>
+    <rect x="266" y="660" width="10" height="30"/>
+    <rect x="298" y="660" width="10" height="30"/>
+    <!-- superstructure block -->
+    <path d="M 700,722 L 700,610 L 760,580 L 900,580 L 940,610 L 940,722 Z"/>
+    <rect x="740" y="560" width="16" height="40"/>
+    <rect x="880" y="560" width="16" height="40"/>
+    <!-- mast -->
+    <line x1="820" y1="580" x2="820" y2="470" stroke="#0a0a0c" stroke-width="6"/>
+    <line x1="790" y1="510" x2="850" y2="510" stroke="#0a0a0c" stroke-width="5"/>
+    <line x1="800" y1="470" x2="840" y2="470" stroke="#0a0a0c" stroke-width="4"/>
+    <!-- funnel -->
+    <path d="M 960,722 L 960,640 L 985,616 L 1030,616 L 1055,640 L 1055,722 Z"/>
+    <!-- aft turret -->
+    <path d="M 1180,726 L 1180,694 L 1250,694 L 1250,726 Z"/>
+    <ellipse cx="1215" cy="692" rx="30" ry="9"/>
+  </g>
+
+  <!-- funnel smoke -->
+  <g stroke="#606070" stroke-width="14" fill="none" opacity="0.14" filter="url(#soften)">
+    <path d="M1000,616 C 980,570 1030,540 1005,495 C 985,458 1020,430 1000,395"/>
+  </g>
+
+  <!-- rim light along hull top edge -->
+  <path d="M -20,760 L 120,742 L 300,730 L 520,724 L 780,720 L 1040,724 L 1280,732 L 1480,744 L 1620,760"
+        fill="none" stroke="#e0c070" stroke-width="1.5" opacity="0.30"/>
+
+  <!-- waterline glow reflection -->
+  <rect x="0" y="850" width="1600" height="50" fill="url(#waterGlow)"/>
+</svg>
